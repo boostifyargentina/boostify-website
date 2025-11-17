@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "title": "Producto 1",
+      "slug": "producto-1",
+      "price": 11000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 1.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 2",
+      "slug": "producto-2",
+      "price": 12000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 2.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 3",
+      "slug": "producto-3",
+      "price": 13000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 3.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 4",
+      "slug": "producto-4",
+      "price": 14000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 4.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 5",
+      "slug": "producto-5",
+      "price": 15000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 5.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 6",
+      "slug": "producto-6",
+      "price": 16000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 6.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 7",
+      "slug": "producto-7",
+      "price": 17000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 7.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 8",
+      "slug": "producto-8",
+      "price": 18000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 8.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 9",
+      "slug": "producto-9",
+      "price": 19000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 9.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    },
+    {
+      "title": "Producto 10",
+      "slug": "producto-10",
+      "price": 20000,
+      "image": "assets/uploads/placeholder.jpg",
+      "description": "Descripci\u00f3n del producto 10.",
+      "mp_link": "https://www.mercadopago.com.ar"
+    }
+  ]
+}

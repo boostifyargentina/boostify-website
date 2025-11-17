@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Producto - Boostify</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="producto"></div>
+
+<script>
+const slug = new URLSearchParams(location.search).get("slug");
+async function load(){
+  const data = await fetch("data/products.json").then(r=>r.json());
+  const p = data.products.find(x=>x.slug===slug);
+  if(!p){ document.body.innerHTML="Producto no encontrado"; return; }
+  document.getElementById("producto").innerHTML = `
+    <h1>${p.title}</h1>
+    <img src="${p.image}" style="width:300px;border-radius:10px"><br><br>
+    <p>${p.description}</p>
+    <h3>$ ${p.price}</h3>
+    <a href="${p.mp_link}" style="padding:10px 20px;background:#0ea5ff;color:#000;border-radius:8px;text-decoration:none;font-weight:bold;">Pagar con MP</a>
+  `;
+}
+load();
+</script>
+
+</body>
+</html>
